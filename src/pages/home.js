@@ -308,7 +308,7 @@ const twoWorlds = () => `
           <span class="tag" style="--tag-color:#5F7A57;--tag-soft:#EDF2E8">在学校</span>
           <h3>一扇画出来的窗，一块翻过去的牌</h3>
           <p>教室黑板右边挂着一块倒计时牌，每天早读前有人把它翻一页，数字就少一天。而走廊尽头的（4）班，知夏的草稿纸角落永远有一扇窗——牌翻一页，窗就多一条光；到了六月，窗画满了，人该推门了。</p>
-          <a class="text-link" href="#/stories/26">读《开盒》 ${icon('arrowRight')}</a>
+          <a class="text-link" href="#/stories/26">读《三分之二》 ${icon('arrowRight')}</a>
         </div>
       </article>
     </div>
